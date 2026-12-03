@@ -4,6 +4,14 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.1] - 2026-12-03
+
+### Fixed
+
+- **Update from 0.1.0**: the update script called methods and constants of the module
+  class, which PrestaShop still holds in its old version during an update, so the update
+  would stop. The script now creates the table, the setting and the hooks on its own.
+
 ## [0.2.0] - 2026-12-03
 
 ### Added
