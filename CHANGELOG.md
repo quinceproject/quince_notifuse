@@ -4,6 +4,25 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.0] - 2026-12-03
+
+### Added
+
+- **The shop counts a newsletter sign-up only after the click in the email**, with Quince CMP
+  0.6.0. In a language with a list chosen, a sign-up waits for the confirmation: the module
+  checks it from the cron (every 5 minutes in the first hour, then hourly, then daily) and
+  reports it to Quince CMP with the time of the click. After the number of days set in the
+  settings ("Days to wait for the confirmation", 30 by default) the sign-up lapses. Once a
+  day the module compares the lists with the shop: a later click still signs the customer
+  up, and an unsubscribe made in Notifuse is recorded in the shop.
+- The customer sees "Check your inbox: we have sent you a link to confirm your newsletter
+  subscription." after registering or saving the account with the newsletter ticked.
+
+### Changed
+
+- A sign-up made by staff in the back office or by an outside system goes to the list as
+  active, without the confirmation email.
+
 ## [0.1.0] - 2026-11-24
 
 ### Added

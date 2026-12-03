@@ -37,7 +37,7 @@ final class Outbox
 {
     public const TABLE = 'quince_notifuse_outbox';
 
-    public const KINDS = ['contact', 'subscribe', 'list_status', 'unsubscribe', 'email_change', 'event'];
+    public const KINDS = ['contact', 'subscribe', 'subscribe_direct', 'list_status', 'unsubscribe', 'email_change', 'event'];
 
     /** Ile prób, zanim wpis zostaje uznany za nieudany. */
     public const MAX_ATTEMPTS = 6;

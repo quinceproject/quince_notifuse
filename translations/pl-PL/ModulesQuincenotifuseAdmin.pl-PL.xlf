@@ -450,6 +450,18 @@
         <source>Workspace secret</source>
         <target>Sekret obszaru roboczego</target>
       </trans-unit>
+      <trans-unit id="quince.notifuse.113">
+        <source>Days to wait for the confirmation</source>
+        <target>Ile dni czekać na potwierdzenie</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.115">
+        <source>List sign-up without confirmation</source>
+        <target>Zapis na listę bez potwierdzenia</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.114">
+        <source>Until the customer clicks the link in the email, the shop does not count them as signed up. After this many days without a click the sign-up lapses. A later click still signs them up: the shop checks the list once a day.</source>
+        <target>Dopóki klient nie kliknie linku w mailu, sklep nie uznaje go za zapisanego. Po tylu dniach bez kliknięcia zapis wygasa. Późniejsze kliknięcie i tak go zapisze: sklep sprawdza listę raz dziennie.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

@@ -58,6 +58,8 @@ final class NotifuseSettings
         // Przełączniki zdarzeń: {"nazwa": 0|1}. Brak wpisu znaczy „włączone".
         'EVENTS' => '{}',
         'ABANDON_MINUTES' => '60',
+        // Ile dni sklep czeka na kliknięcie w link potwierdzający zapis.
+        'CONFIRM_DAYS' => '30',
         'IMAGE_TYPE' => 'home_default',
         'RECENT' => '0',
         'RECENT_FIELD' => 'custom_json_1',
@@ -172,6 +174,7 @@ final class NotifuseSettings
         $this->zapisz('ALERT', !empty($dane['ALERT']) ? '1' : '0');
 
         $this->zapisz('ABANDON_MINUTES', (string) max(15, min(10080, (int) ($dane['ABANDON_MINUTES'] ?? 60))));
+        $this->zapisz('CONFIRM_DAYS', (string) max(1, min(365, (int) ($dane['CONFIRM_DAYS'] ?? 30))));
         $this->zapisz('RECENT_COUNT', (string) max(1, min(20, (int) ($dane['RECENT_COUNT'] ?? 10))));
 
         $pole = (string) ($dane['RECENT_FIELD'] ?? '');

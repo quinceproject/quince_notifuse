@@ -158,6 +158,13 @@
                 {% endfor %}
                 <div class="qc-hint" style="margin:0">{{ 'The lists appear here once the shop connects to Notifuse.'|trans }}</div>
             {% endif %}
+
+            <div class="qc-field">
+                <label class="qc-label" for="q-nf-confirm-days">{{ 'Days to wait for the confirmation'|trans }}</label>
+                <input type="number" class="qc-field-base qc-focusable" id="q-nf-confirm-days" name="CONFIRM_DAYS"
+                       value="{{ u.CONFIRM_DAYS }}" min="1" max="365" step="1" style="inline-size:120px">
+                <div class="qc-hint">{{ 'Until the customer clicks the link in the email, the shop does not count them as signed up. After this many days without a click the sign-up lapses. A later click still signs them up: the shop checks the list once a day.'|trans }}</div>
+            </div>
         </div>
     </div>
 

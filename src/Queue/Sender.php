@@ -170,6 +170,12 @@ final class Sender
                     $this->zeSklepami($klient, (array) ($dane['contact'] ?? [])),
                     (array) ($dane['list_ids'] ?? [])
                 ),
+                // Zapis, za który odpowiada pracownik albo system zewnętrzny: od razu
+                // aktywny, bez maila z prośbą o potwierdzenie.
+                'subscribe_direct' => $klient->zapiszNaListyBezPotwierdzenia(
+                    $this->zeSklepami($klient, (array) ($dane['contact'] ?? [])),
+                    (array) ($dane['list_ids'] ?? [])
+                ),
                 'list_status' => $klient->zmienStatusNaLiscie(
                     (string) ($dane['email'] ?? ''),
                     (string) ($dane['list_id'] ?? ''),

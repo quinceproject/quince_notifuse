@@ -141,6 +141,34 @@ final class NotifuseClient
         return is_array($odpowiedz['contact'] ?? null) ? $odpowiedz['contact'] : null;
     }
 
+    /**
+     * Kontakty z danym statusem na liście, stronami po 100, razem z zapisami
+     * na listy (stąd chwila zmiany statusu: `updated_at` zapisu na tej liście).
+     *
+     * @return array{contacts:array<int,array<string,mixed>>,next_cursor:string}
+     */
+    public function kontaktyNaLiscie(string $idListy, string $status, string $kursor = ''): array
+    {
+        $zapytanie = [
+            'workspace_id' => $this->obszar,
+            'list_id' => $idListy,
+            'contact_list_status' => $status,
+            'with_contact_lists' => 'true',
+            'limit' => 100,
+        ];
+
+        if ($kursor !== '') {
+            $zapytanie['cursor'] = $kursor;
+        }
+
+        $odpowiedz = $this->zadanie('GET', '/api/contacts.list', $zapytanie);
+
+        return [
+            'contacts' => array_values(array_filter((array) ($odpowiedz['contacts'] ?? []), 'is_array')),
+            'next_cursor' => (string) ($odpowiedz['next_cursor'] ?? ''),
+        ];
+    }
+
     public function zmienStatusNaLiscie(string $email, string $idListy, string $status): void
     {
         $this->zadanie('POST', '/api/contactLists.updateStatus', [], [

@@ -15,6 +15,7 @@ if (!defined('_PS_VERSION_')) {
 
 use Quince\Notifuse\Queue\Sender;
 use Quince\Notifuse\Source\AbandonedCarts;
+use Quince\Notifuse\Source\Confirmation;
 use Quince\Notifuse\Settings\NotifuseSettings;
 
 /**
@@ -38,8 +39,17 @@ class Quince_NotifuseCronModuleFrontController extends ModuleFrontController
         }
 
         $porzucone = (new AbandonedCarts())->wyslij();
+        $wysylka = (new Sender())->wyslijZalegle();
 
-        $this->odpowiedz((new Sender())->wyslijZalegle() + ['abandoned_carts' => $porzucone]);
+        // Potwierdzenia zapisów sprawdzamy po wysyłce: świeża prośba musi
+        // najpierw dotrzeć do Notifuse.
+        $potwierdzenia = new Confirmation();
+
+        $this->odpowiedz($wysylka + [
+            'abandoned_carts' => $porzucone,
+            'confirmations' => $potwierdzenia->sprawdz(),
+            'reconcile' => $potwierdzenia->uzgodnij((int) $this->context->shop->id),
+        ]);
     }
 
     /** @param array<string,mixed> $dane */

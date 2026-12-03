@@ -140,6 +140,12 @@ final class Account
             return;
         }
 
+        // Zapis czekający na potwierdzenie przychodzi z Quince CMP
+        // (`Confirmation::prosba()`): tu wysłalibyśmy go drugi raz.
+        if ((new Confirmation($this->ustawienia, $this->wysylka))->wymaga(Confirmation::CODE, $idShop, $idLang)) {
+            return;
+        }
+
         $this->zapisz($email, $idLang, $idShop, [
             'email' => $email,
             'language' => (string) Language::getIsoById($idLang),
@@ -157,7 +163,12 @@ final class Account
             return;
         }
 
-        $this->wysylka->dodajIWyslij($idShop, 'subscribe', $idListy, $email, [
+        // Klient na froncie potwierdza zapis linkiem z maila. Zapis zrobiony
+        // przez pracownika w panelu albo przez system zewnętrzny idzie od razu
+        // jako aktywny: za zgodę odpowiada ten, kto go wpisał.
+        $rodzaj = \Context::getContext()->controller instanceof \FrontController ? 'subscribe' : 'subscribe_direct';
+
+        $this->wysylka->dodajIWyslij($idShop, $rodzaj, $idListy, $email, [
             'contact' => $kontakt,
             'list_ids' => [$idListy],
         ]);

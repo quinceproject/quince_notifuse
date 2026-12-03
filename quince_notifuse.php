@@ -18,6 +18,7 @@ require_once __DIR__ . '/vendor/autoload.php';
 use Quince\Notifuse\Queue\Outbox;
 use Quince\Notifuse\Source\Account;
 use Quince\Notifuse\Source\Behaviour;
+use Quince\Notifuse\Source\Confirmation;
 use Quince\Notifuse\Source\Consent;
 use Quince\Notifuse\Source\Front;
 use Quince\Notifuse\Source\ProductAlerts;
@@ -41,7 +42,7 @@ class Quince_Notifuse extends Module
     {
         $this->name = 'quince_notifuse';
         $this->tab = 'emailing';
-        $this->version = '0.1.0';
+        $this->version = '0.2.0';
         $this->author = 'Quince Project';
         $this->need_instance = 0;
         $this->ps_versions_compliancy = ['min' => '9.0.0', 'max' => '9.99.99'];
@@ -79,22 +80,38 @@ class Quince_Notifuse extends Module
     /** Hak zgłaszany przez Quince Omnibus po zapisie ceny niższej od poprzedniej. */
     public const HOOK_PRICE_DROPPED = 'actionQuincePriceDropped';
 
+    /** Haki Quince CMP: czy zapis wymaga potwierdzenia z maila i prośba o zapis. */
+    public const HOOKS_CONFIRMATION = [
+        'actionQuinceConsentNeedsConfirmation' => 'Quince: consent waits for an email confirmation',
+        'actionQuinceConsentPending' => 'Quince: consent request waits for an email confirmation',
+    ];
+
+    /** Haki spoza rdzenia muszą istnieć, zanim moduł się pod nie podepnie. */
+    public static function zalozHaki(): void
+    {
+        $haki = [self::HOOK_PRICE_DROPPED => 'Quince: product price dropped'] + self::HOOKS_CONFIRMATION;
+
+        foreach ($haki as $nazwa => $tytul) {
+            if (!Hook::getIdByName($nazwa)) {
+                $hak = new Hook();
+                $hak->name = $nazwa;
+                $hak->title = $tytul;
+                $hak->add();
+            }
+        }
+    }
+
     public function install(): bool
     {
-        // Hak spoza rdzenia musi istnieć, zanim moduł się pod niego podepnie.
-        if (!Hook::getIdByName(self::HOOK_PRICE_DROPPED)) {
-            $hak = new Hook();
-            $hak->name = self::HOOK_PRICE_DROPPED;
-            $hak->title = 'Quince: product price dropped';
-            $hak->description = 'Quince Omnibus recorded a price lower than the previous one.';
-            $hak->add();
-        }
+        self::zalozHaki();
 
         return parent::install()
             && (new Outbox())->installTable()
             && Behaviour::installTables()
             && Consent::installTable()
+            && Confirmation::installTable()
             && (new NotifuseSettings())->installDefaults()
+            && $this->registerHook(array_keys(self::HOOKS_CONFIRMATION))
             && $this->registerHook([
                 'actionQuinceRegisterFeature',
                 // Konto i newsletter.
@@ -279,6 +296,47 @@ class Quince_Notifuse extends Module
     }
 
     /**
+     * Quince CMP pyta, czy zapis wymaga kliknięcia w link z maila. Tak, gdy
+     * dla języka klienta jest wybrana lista newslettera.
+     *
+     * @param array<string,mixed> $params code, id_shop, id_lang
+     */
+    public function hookActionQuinceConsentNeedsConfirmation(array $params): bool
+    {
+        try {
+            return (new Confirmation())->wymaga(
+                (string) ($params['code'] ?? ''),
+                (int) ($params['id_shop'] ?? $this->idSklepu()),
+                (int) ($params['id_lang'] ?? $this->context->language->id)
+            );
+        } catch (\Throwable $e) {
+            PrestaShopLogger::addLog('[quince_notifuse] ' . $e->getMessage(), 3, null, 'Module', (int) $this->id);
+
+            return false;
+        }
+    }
+
+    /**
+     * Quince CMP wstrzymał zapis do potwierdzenia: Notifuse wysyła mail z linkiem.
+     *
+     * @param array<string,mixed> $params code, email, id_customer, id_shop, id_lang, source
+     */
+    public function hookActionQuinceConsentPending(array $params): void
+    {
+        if (($params['code'] ?? '') !== Confirmation::CODE) {
+            return;
+        }
+
+        $this->bezpiecznie(fn () => (new Confirmation())->prosba(
+            (string) ($params['email'] ?? ''),
+            (int) ($params['id_customer'] ?? 0),
+            (int) ($params['id_shop'] ?? $this->idSklepu()),
+            (int) ($params['id_lang'] ?? $this->context->language->id),
+            (string) ($params['source'] ?? '')
+        ));
+    }
+
+    /**
      * Haki wywołuje rdzeń w trakcie żądania klienta (rejestracja, zamówienie).
      * Błąd po naszej stronie nie może przerwać tamtego żądania: zapisujemy go
      * w dzienniku PrestaShopa i idziemy dalej.
@@ -302,6 +360,7 @@ class Quince_Notifuse extends Module
         return (new Outbox())->dropTable()
             && Behaviour::dropTables()
             && Consent::dropTable()
+            && Confirmation::dropTable()
             && (new NotifuseSettings())->deleteAll()
             && parent::uninstall();
     }
