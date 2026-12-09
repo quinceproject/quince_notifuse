@@ -4,6 +4,21 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.2] - 2026-12-09
+
+### Security
+
+- **Notifuse address must be public https**: the module sends the API key to that
+  address, so it now accepts only an `https://` address that resolves outside the
+  server's own network, the same check as Quince CMP and Quince Events. The check runs
+  on save and before every request; the connection is pinned to the checked address and
+  does not follow redirects. Before, any well-formed address was accepted, including
+  `http://` (the key went in plain text) and internal addresses such as `127.0.0.1` or
+  the cloud metadata service. A rejected address does not replace the saved one and the
+  settings page says why. In PrestaShop debug mode the check is off, for a local test
+  API. **Before updating, make sure the saved address is `https://` and public**,
+  otherwise sending stops until it is corrected.
+
 ## [0.2.1] - 2026-12-03
 
 ### Fixed

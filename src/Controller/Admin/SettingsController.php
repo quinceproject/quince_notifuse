@@ -106,6 +106,15 @@ class SettingsController extends QuinceController
             $ustawienia->usunSekret();
         }
 
+        // Reszta ustawień zapisana; adres serwera został poprzedni.
+        if ($ustawienia->urlError() !== '') {
+            $this->addFlash('error', $this->trans('The Notifuse address was not saved: %reason%', self::DOMENA, [
+                '%reason%' => $this->trans($ustawienia->urlError(), self::DOMENA),
+            ]));
+
+            return $this->redirectToRoute('quince_notifuse_settings');
+        }
+
         $this->addFlash('success', $this->trans('Settings saved.', self::DOMENA));
 
         return $this->redirectToRoute('quince_notifuse_settings');

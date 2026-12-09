@@ -462,6 +462,26 @@
         <source>Until the customer clicks the link in the email, the shop does not count them as signed up. After this many days without a click the sign-up lapses. A later click still signs them up: the shop checks the list once a day.</source>
         <target>Dopóki klient nie kliknie linku w mailu, sklep nie uznaje go za zapisanego. Po tylu dniach bez kliknięcia zapis wygasa. Późniejsze kliknięcie i tak go zapisze: sklep sprawdza listę raz dziennie.</target>
       </trans-unit>
+      <trans-unit id="quince.notifuse.116">
+        <source>The Notifuse address was not saved: %reason%</source>
+        <target>Nie zapisano adresu Notifuse. %reason%</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.117">
+        <source>The Notifuse address must be an absolute https:// address.</source>
+        <target>Adres musi być pełnym adresem zaczynającym się od https://.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.118">
+        <source>The Notifuse address has no host name.</source>
+        <target>W adresie brakuje nazwy serwera.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.119">
+        <source>The Notifuse host name does not resolve to any address.</source>
+        <target>Nie da się odnaleźć serwera o tej nazwie.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.120">
+        <source>The Notifuse address points inside this server's own network.</source>
+        <target>Adres prowadzi do wewnętrznej sieci tego serwera, a nie do Notifuse w internecie.</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

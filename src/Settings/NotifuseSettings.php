@@ -73,6 +73,15 @@ final class NotifuseSettings
     /** Kiedy ostatnio poszedł mail o błędach wysyłki (znacznik czasu, globalnie). */
     public const LAST_ALERT = 'QUINCE_NOTIFUSE_LAST_ALERT';
 
+    /** Powód odrzucenia adresu serwera przy ostatnim `save()`; pusty, gdy przeszedł. */
+    private string $bladAdresu = '';
+
+    /** Powód, dla którego `save()` nie zapisał adresu serwera; pusty, gdy zapisał. */
+    public function urlError(): string
+    {
+        return $this->bladAdresu;
+    }
+
     /** @return array<string,string> */
     public function all(?int $idShop = null): array
     {
@@ -141,8 +150,28 @@ final class NotifuseSettings
      */
     public function save(array $dane): void
     {
+        // Adres, który nie przechodzi sprawdzenia (`Endpoint`), nie nadpisuje
+        // zapisanego. Panel pokazuje wtedy powód (`urlError`). Pusty adres wolno
+        // zapisać: to odłączenie od Notifuse. W trybie deweloperskim, jak przy
+        // wysyłce, przechodzi każdy poprawny adres (atrapa API na localhost).
         $adres = rtrim(trim((string) ($dane['URL'] ?? '')), '/');
-        $this->zapisz('URL', filter_var($adres, FILTER_VALIDATE_URL) ? $adres : '');
+        $this->bladAdresu = '';
+
+        if ($adres === '') {
+            $this->zapisz('URL', '');
+        } elseif (defined('_PS_MODE_DEV_') && _PS_MODE_DEV_) {
+            if (filter_var($adres, FILTER_VALIDATE_URL)) {
+                $this->zapisz('URL', $adres);
+            }
+        } else {
+            $ocena = \Quince\Notifuse\Api\Endpoint::sprawdz($adres);
+
+            if ($ocena['ok']) {
+                $this->zapisz('URL', $adres);
+            } else {
+                $this->bladAdresu = $ocena['error'];
+            }
+        }
         $this->zapisz('WORKSPACE', preg_replace('/[^A-Za-z0-9_-]/', '', (string) ($dane['WORKSPACE'] ?? '')) ?? '');
 
         foreach (self::UKRYTE as $klucz) {

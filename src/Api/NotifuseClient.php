@@ -205,13 +205,32 @@ final class NotifuseClient
             $naglowki[] = 'Authorization: Bearer ' . $this->klucz;
         }
 
-        $ch = curl_init($url);
         $opcje = [
             CURLOPT_RETURNTRANSFER => true,
             CURLOPT_TIMEOUT => self::TIMEOUT,
             CURLOPT_CONNECTTIMEOUT => self::CONNECT_TIMEOUT,
             CURLOPT_CUSTOMREQUEST => $metoda,
+            // Przekierowanie omija sprawdzenie adresu, więc za nim nie idziemy.
+            CURLOPT_FOLLOWLOCATION => false,
         ];
+
+        // Sprawdzenie przy każdym zapytaniu, nie tylko przy zapisie ustawień:
+        // chroni też przed adresem zapisanym przed tą wersją i przed nazwą, która
+        // od tamtej pory wskazuje gdzie indziej. Wyjątek: tryb deweloperski, bo
+        // atrapa API do testów stoi na `http://localhost`.
+        if (!(defined('_PS_MODE_DEV_') && _PS_MODE_DEV_)) {
+            $ocena = Endpoint::sprawdz($url);
+
+            if (!$ocena['ok']) {
+                throw new NotifuseException($ocena['error']);
+            }
+
+            // Połączenie przypięte do sprawdzonego adresu: DNS nie odpowie
+            // między sprawdzeniem a połączeniem czym innym.
+            $opcje[CURLOPT_RESOLVE] = [Endpoint::resolveEntry($ocena)];
+        }
+
+        $ch = curl_init($url);
 
         if ($cialo !== null) {
             $naglowki[] = 'Content-Type: application/json';
