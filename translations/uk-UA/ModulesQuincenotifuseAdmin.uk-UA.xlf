@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="uk-UA" datatype="plaintext" original="ModulesQuincenotifuseAdmin">
+    <body>
+      <trans-unit id="quince.notifuse.001">
+        <source>A cart with an email address stays without an order longer than the time below.</source>
+        <target>Кошик з адресою електронної пошти залишається без замовлення довше, ніж зазначений нижче час.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.002">
+        <source>A customer creates an account in the shop.</source>
+        <target>Клієнт створює обліковий запис у магазині.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.003">
+        <source>A customer places an order in the shop. Stops the cart reminders.</source>
+        <target>Клієнт оформлює замовлення в магазині. Зупиняє нагадування про кошик.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.004">
+        <source>A customer who signs up in the shop goes to the list in their language. Notifuse sends them an email asking to confirm the sign-up.</source>
+        <target>Клієнт, який підписався в магазині, потрапляє до списку своєю мовою. Notifuse надсилає йому лист із проханням підтвердити підписку.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.005">
+        <source>A field nothing else uses. Saving overwrites what is in it.</source>
+        <target>Поле, яке більше ніщо не використовує. Збереження перезаписує його вміст.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.006">
+        <source>A list of recently viewed products saved on the contact card in Notifuse. A newsletter template can show it to each recipient.</source>
+        <target>Список нещодавно переглянутих товарів, збережений у картці контакту в Notifuse. Шаблон розсилки може показати його кожному одержувачу.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.007">
+        <source>A product the customer has in favourites or in an open cart gets cheaper. Works with Quince Omnibus.</source>
+        <target>Товар, який клієнт має в обраному або у відкритому кошику, дешевшає. Працює з модулем Quince Omnibus.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.008">
+        <source>A product the customer has in favourites or in an open cart is back in stock. Not sent to customers who signed up for the shop's own stock alert.</source>
+        <target>Товар, який клієнт має в обраному або у відкритому кошику, знову в наявності. Не надсилається клієнтам, які підписалися на сповіщення магазину про наявність.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.009">
+        <source>A signed-in customer adds a product to the favourites list.</source>
+        <target>Клієнт, який увійшов, додає товар до обраного.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.010">
+        <source>A signed-in customer, or one who came from an email link, adds a product to the cart.</source>
+        <target>Клієнт, який увійшов, або той, хто прийшов за посиланням з листа, додає товар до кошика.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.011">
+        <source>A signed-in customer, or one who came from an email link, opens a product page. After signing in, the shop also sends the products viewed earlier in this browser.</source>
+        <target>Клієнт, який увійшов, або той, хто прийшов за посиланням з листа, відкриває сторінку товару. Після входу магазин надсилає також товари, переглянуті раніше в цьому браузері.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.012">
+        <source>API key</source>
+        <target>Ключ API</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.013">
+        <source>Abandoned cart</source>
+        <target>Покинутий кошик</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.014">
+        <source>Added to cart</source>
+        <target>Додавання до кошика</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.015">
+        <source>Added to favourites</source>
+        <target>Додавання до обраного</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.016">
+        <source>All</source>
+        <target>Усі</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.017">
+        <source>An order gets a status marked as shipped in the shop. With the tracking number.</source>
+        <target>Замовлення отримує статус, позначений у магазині як відправлений. З номером відправлення.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.018">
+        <source>Attempts</source>
+        <target>Спроби</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.019">
+        <source>Back in stock</source>
+        <target>Знову в наявності</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.020">
+        <source>Cart abandoned after (minutes)</source>
+        <target>Кошик вважається покинутим через (хвилини)</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.021">
+        <source>Check the connection</source>
+        <target>Перевірити з'єднання</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.022">
+        <source>Checkout and registration keep working. The shop remembers what it did not send and tries again later.</source>
+        <target>Оформлення замовлення та реєстрація працюють далі. Магазин пам'ятає, чого не надіслав, і пробує ще раз пізніше.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.023">
+        <source>Clear</source>
+        <target>Очистити</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.024">
+        <source>Connected to workspace &lt;strong&gt;%workspace%&lt;/strong&gt;.</source>
+        <target>З'єднано з робочим простором &lt;strong&gt;%workspace%&lt;/strong&gt;.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.025">
+        <source>Connection to Notifuse</source>
+        <target>З'єднання з Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.026">
+        <source>Contact</source>
+        <target>Контакт</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.027">
+        <source>Create the API key in Notifuse under Settings → API Keys, with read and write access to contacts and lists.</source>
+        <target>Ключ API створюється в Notifuse у Settings → API Keys, з доступом на читання і запис контактів і списків.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.028">
+        <source>Details</source>
+        <target>Деталі</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.029">
+        <source>Do not sign up</source>
+        <target>Не підписувати</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.030">
+        <source>Email</source>
+        <target>E-mail</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.031">
+        <source>Email me</source>
+        <target>Надіслати мені лист</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.032">
+        <source>Email…</source>
+        <target>E-mail…</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.033">
+        <source>Event</source>
+        <target>Подія</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.034">
+        <source>Events</source>
+        <target>Події</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.035">
+        <source>Failed</source>
+        <target>Невдало</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.036">
+        <source>Field in Notifuse</source>
+        <target>Поле в Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.037">
+        <source>Filter</source>
+        <target>Фільтрувати</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.038">
+        <source>From</source>
+        <target>Від</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.039">
+        <source>If sending stops working</source>
+        <target>Коли надсилання перестане працювати</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.040">
+        <source>Information</source>
+        <target>Інформація</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.041">
+        <source>Invalid security token, please try again.</source>
+        <target>Недійсний токен безпеки, спробуйте ще раз.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.042">
+        <source>Last answer from Notifuse</source>
+        <target>Остання відповідь Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.043">
+        <source>Leave it empty to keep the saved key.</source>
+        <target>Залиште порожнім, щоб зберегти збережений ключ.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.044">
+        <source>List &lt;strong&gt;%list%&lt;/strong&gt; does not ask to confirm the sign-up. In Notifuse turn on "Double opt-in" and make the list public.</source>
+        <target>Список &lt;strong&gt;%list%&lt;/strong&gt; не просить підтвердити підписку. У Notifuse увімкніть «Double opt-in» і зробіть список публічним.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.045">
+        <source>List &lt;strong&gt;%list%&lt;/strong&gt; no longer exists in Notifuse. Choose another one.</source>
+        <target>Списку &lt;strong&gt;%list%&lt;/strong&gt; більше немає в Notifuse. Виберіть інший.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.046">
+        <source>List in Notifuse</source>
+        <target>Список у Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.047">
+        <source>List sign-up</source>
+        <target>Підписка на список</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.048">
+        <source>List status</source>
+        <target>Статус у списку</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.049">
+        <source>Log</source>
+        <target>Журнал</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.050">
+        <source>Newsletter</source>
+        <target>Newsletter</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.051">
+        <source>Next attempt</source>
+        <target>Наступна спроба</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.052">
+        <source>Not set</source>
+        <target>Не встановлено</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.053">
+        <source>Not set yet</source>
+        <target>Ще не встановлено</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.054">
+        <source>Nothing matches these filters.</source>
+        <target>Ніщо не відповідає цим фільтрам.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.055">
+        <source>Notifuse address</source>
+        <target>Адреса Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.056">
+        <source>Notifuse did not accept it. The reason is below.</source>
+        <target>Notifuse цього не прийняв. Причину вказано нижче.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.057">
+        <source>Notifuse did not accept the connection: %error%</source>
+        <target>Notifuse не прийняв з'єднання: %error%</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.058">
+        <source>Notifuse records where a customer came from and which pages they went through: for customers from an email link and for signed-in customers.</source>
+        <target>Notifuse записує, звідки прийшов клієнт і якими сторінками пройшов: для клієнтів, що прийшли за посиланням з листа, і для тих, хто увійшов.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.059">
+        <source>Number of products</source>
+        <target>Кількість товарів</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.060">
+        <source>On</source>
+        <target>Увімкнено</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.061">
+        <source>One message a day at most, to the shop address.</source>
+        <target>Не більше одного повідомлення на день, на адресу магазину.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.062">
+        <source>Only for customers who agreed to analytics cookies.</source>
+        <target>Лише для клієнтів, які погодилися на аналітичні cookie-файли.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.063">
+        <source>Only for customers who agreed to analytics cookies. In Notifuse turn on Web Analytics, add the shop domain to the allowed ones and turn on identifying customers from email links.</source>
+        <target>Лише для клієнтів, які погодилися на аналітичні cookie-файли. У Notifuse увімкніть Web Analytics, додайте домен магазину до дозволених і ввімкніть розпізнавання клієнтів за посиланнями з листів.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.064">
+        <source>Order</source>
+        <target>Замовлення</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.065">
+        <source>Order shipped</source>
+        <target>Замовлення відправлено</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.066">
+        <source>Page %page% of %pages%, %total% entries</source>
+        <target>Сторінка %page% з %pages%, записів: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.067">
+        <source>Passes contacts, newsletter sign-ups and shop events to Notifuse.</source>
+        <target>Передає до Notifuse контакти, підписки на розсилку та події магазину.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.068">
+        <source>PrestaShop has no clock of its own. Call this address from the server cron every 5 minutes:</source>
+        <target>PrestaShop не має власного годинника. Викликайте цю адресу з cron сервера кожні 5 хвилин:</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.069">
+        <source>Price drop</source>
+        <target>Зниження ціни</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.070">
+        <source>Product picture in the event</source>
+        <target>Зображення товару в події</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.071">
+        <source>Product viewed</source>
+        <target>Переглянутий товар</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.072">
+        <source>Quince Notifuse</source>
+        <target>Quince Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.073">
+        <source>Recently viewed on the contact</source>
+        <target>Нещодавно переглянуті в контакті</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.074">
+        <source>Registration</source>
+        <target>Реєстрація</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.075">
+        <source>Remove the saved secret</source>
+        <target>Видалити збережений секрет</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.076">
+        <source>Retry</source>
+        <target>Повторити</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.077">
+        <source>Save</source>
+        <target>Зберегти</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.078">
+        <source>Save the list</source>
+        <target>Зберегти список</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.079">
+        <source>Saves the settings of this shop.</source>
+        <target>Зберігає налаштування цього магазину.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.080">
+        <source>Send</source>
+        <target>Надіслати</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.081">
+        <source>Send a test event</source>
+        <target>Надіслати тестову подію</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.082">
+        <source>Send now</source>
+        <target>Надіслати зараз</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.083">
+        <source>Sending from the cron</source>
+        <target>Надсилання з cron</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.084">
+        <source>Sending to Notifuse is failing on %shop%</source>
+        <target>Надсилання до Notifuse не працює в магазині %shop%</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.085">
+        <source>Sent</source>
+        <target>Надіслано</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.086">
+        <source>Sent.</source>
+        <target>Надіслано.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.087">
+        <source>Settings</source>
+        <target>Налаштування</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.088">
+        <source>Settings saved.</source>
+        <target>Налаштування збережено.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.089">
+        <source>Shop language</source>
+        <target>Мова магазину</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.090">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.091">
+        <source>Submitted</source>
+        <target>Створено</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.092">
+        <source>The address you sign in to Notifuse at.</source>
+        <target>Адреса, за якою ви входите до Notifuse.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.093">
+        <source>The identifier from the Notifuse panel address, after /workspace/.</source>
+        <target>Ідентифікатор з адреси панелі Notifuse, після /workspace/.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.094">
+        <source>The lists appear here once the shop connects to Notifuse.</source>
+        <target>Списки з'являться тут, коли магазин з'єднається з Notifuse.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.095">
+        <source>The shop also asks to confirm the sign-up (Newsletter subscription module, verification email). Turn it off there, or the customer gets two emails.</source>
+        <target>Магазин теж просить підтвердити підписку (модуль «Підписка на розсилку», лист для підтвердження). Вимкніть це там, інакше клієнт отримає два листи.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.096">
+        <source>The shop passes contacts, newsletter sign-ups and events to Notifuse. Automations in Notifuse decide whether a customer gets an email.</source>
+        <target>Магазин передає до Notifuse контакти, підписки на розсилку та події. Чи отримає клієнт лист, вирішують автоматизації в Notifuse.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.097">
+        <source>The size an email with the cart or with a viewed product shows.</source>
+        <target>Розмір зображення в листі з кошиком або з переглянутим товаром.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.098">
+        <source>They go to the contact timeline in Notifuse and can start automations. Events about customer behaviour only with their consent to analytics cookies.</source>
+        <target>Вони потрапляють на часову шкалу контакту в Notifuse і можуть запускати автоматизації. Події про поведінку клієнта — лише за його згоди на аналітичні cookie-файли.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.099">
+        <source>This entry is no longer in the log.</source>
+        <target>Цього запису більше немає в журналі.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.100">
+        <source>To</source>
+        <target>До</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.101">
+        <source>Uninstalling removes the settings and the log. Contacts already in Notifuse stay there.</source>
+        <target>Видалення модуля стирає налаштування та журнал. Контакти, які вже є в Notifuse, там залишаються.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.102">
+        <source>Visit tracking</source>
+        <target>Відстеження відвідувань</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.103">
+        <source>Visits to the shop</source>
+        <target>Відвідування магазину</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.104">
+        <source>Waiting</source>
+        <target>Очікують</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.105">
+        <source>Waiting to send</source>
+        <target>Очікує надсилання</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.106">
+        <source>What</source>
+        <target>Що</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.107">
+        <source>What the shop sends</source>
+        <target>Що надсилає магазин</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.108">
+        <source>When</source>
+        <target>Коли</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.109">
+        <source>When Notifuse does not respond</source>
+        <target>Коли Notifuse не відповідає</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.110">
+        <source>Without the secret, visits of signed-in customers are recorded without a name. What the customer did in the shop reaches Notifuse anyway.</source>
+        <target>Без секрету відвідування клієнтів, які увійшли, записуються без імені. Те, що клієнт зробив у магазині, однаково потрапляє до Notifuse.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.111">
+        <source>Workspace</source>
+        <target>Робочий простір</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.112">
+        <source>Workspace secret</source>
+        <target>Секрет робочого простору</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.113">
+        <source>Days to wait for the confirmation</source>
+        <target>Скільки днів чекати на підтвердження</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.115">
+        <source>List sign-up without confirmation</source>
+        <target>Підписка на список без підтвердження</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.114">
+        <source>Until the customer clicks the link in the email, the shop does not count them as signed up. After this many days without a click the sign-up lapses. A later click still signs them up: the shop checks the list once a day.</source>
+        <target>Доки клієнт не натисне посилання в листі, магазин не вважає його підписаним. Після такої кількості днів без натискання підписка втрачає чинність. Пізніше натискання однаково його підпише: магазин перевіряє список раз на день.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.116">
+        <source>The Notifuse address was not saved: %reason%</source>
+        <target>Адресу Notifuse не збережено: %reason%</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.117">
+        <source>The Notifuse address must be an absolute https:// address.</source>
+        <target>Адреса Notifuse має бути повною адресою, що починається з https://.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.118">
+        <source>The Notifuse address has no host name.</source>
+        <target>В адресі Notifuse немає імені хоста.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.119">
+        <source>The Notifuse host name does not resolve to any address.</source>
+        <target>Ім'я хоста Notifuse не вказує на жодну адресу.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.120">
+        <source>The Notifuse address points inside this server's own network.</source>
+        <target>Адреса Notifuse веде у внутрішню мережу цього сервера.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

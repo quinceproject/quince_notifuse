@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="fr-FR" datatype="plaintext" original="ModulesQuincenotifuseShop">
+    <body>
+      <trans-unit id="quince.notifuse.shop.001">
+        <source>Check your inbox: we have sent you a link to confirm your newsletter subscription.</source>
+        <target>Vérifiez votre boîte de réception : nous vous avons envoyé un lien pour confirmer votre inscription à la newsletter.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

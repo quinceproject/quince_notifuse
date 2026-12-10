@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="es-ES" datatype="plaintext" original="ModulesQuincenotifuseAdmin">
+    <body>
+      <trans-unit id="quince.notifuse.001">
+        <source>A cart with an email address stays without an order longer than the time below.</source>
+        <target>Un carrito con dirección de correo electrónico sigue sin pedido más tiempo del indicado abajo.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.002">
+        <source>A customer creates an account in the shop.</source>
+        <target>Un cliente crea una cuenta en la tienda.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.003">
+        <source>A customer places an order in the shop. Stops the cart reminders.</source>
+        <target>Un cliente realiza un pedido en la tienda. Detiene los recordatorios del carrito.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.004">
+        <source>A customer who signs up in the shop goes to the list in their language. Notifuse sends them an email asking to confirm the sign-up.</source>
+        <target>Un cliente que se suscribe en la tienda pasa a la lista de su idioma. Notifuse le envía un correo electrónico para que confirme la suscripción.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.005">
+        <source>A field nothing else uses. Saving overwrites what is in it.</source>
+        <target>Un campo que no se usa para nada más. Al guardar se sobrescribe su contenido.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.006">
+        <source>A list of recently viewed products saved on the contact card in Notifuse. A newsletter template can show it to each recipient.</source>
+        <target>Una lista de productos vistos recientemente, guardada en la ficha del contacto en Notifuse. Una plantilla de boletín puede mostrársela a cada destinatario.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.007">
+        <source>A product the customer has in favourites or in an open cart gets cheaper. Works with Quince Omnibus.</source>
+        <target>Un producto que el cliente tiene en favoritos o en un carrito abierto baja de precio. Funciona con Quince Omnibus.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.008">
+        <source>A product the customer has in favourites or in an open cart is back in stock. Not sent to customers who signed up for the shop's own stock alert.</source>
+        <target>Un producto que el cliente tiene en favoritos o en un carrito abierto vuelve a estar en stock. No se envía a los clientes que se han suscrito a la alerta de stock propia de la tienda.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.009">
+        <source>A signed-in customer adds a product to the favourites list.</source>
+        <target>Un cliente identificado añade un producto a la lista de favoritos.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.010">
+        <source>A signed-in customer, or one who came from an email link, adds a product to the cart.</source>
+        <target>Un cliente identificado, o que ha llegado desde un enlace de un correo electrónico, añade un producto al carrito.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.011">
+        <source>A signed-in customer, or one who came from an email link, opens a product page. After signing in, the shop also sends the products viewed earlier in this browser.</source>
+        <target>Un cliente identificado, o que ha llegado desde un enlace de un correo electrónico, abre una página de producto. Tras iniciar sesión, la tienda también envía los productos vistos antes en este navegador.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.012">
+        <source>API key</source>
+        <target>Clave de API</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.013">
+        <source>Abandoned cart</source>
+        <target>Carrito abandonado</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.014">
+        <source>Added to cart</source>
+        <target>Añadido al carrito</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.015">
+        <source>Added to favourites</source>
+        <target>Añadido a favoritos</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.016">
+        <source>All</source>
+        <target>Todos</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.017">
+        <source>An order gets a status marked as shipped in the shop. With the tracking number.</source>
+        <target>Un pedido recibe un estado marcado como enviado en la tienda. Con el número de seguimiento.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.018">
+        <source>Attempts</source>
+        <target>Intentos</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.019">
+        <source>Back in stock</source>
+        <target>De nuevo en stock</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.020">
+        <source>Cart abandoned after (minutes)</source>
+        <target>Carrito abandonado tras (minutos)</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.021">
+        <source>Check the connection</source>
+        <target>Comprobar la conexión</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.022">
+        <source>Checkout and registration keep working. The shop remembers what it did not send and tries again later.</source>
+        <target>El proceso de compra y el registro siguen funcionando. La tienda recuerda lo que no ha enviado y lo intenta de nuevo más tarde.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.023">
+        <source>Clear</source>
+        <target>Borrar</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.024">
+        <source>Connected to workspace &lt;strong&gt;%workspace%&lt;/strong&gt;.</source>
+        <target>Conectado al espacio de trabajo &lt;strong&gt;%workspace%&lt;/strong&gt;.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.025">
+        <source>Connection to Notifuse</source>
+        <target>Conexión con Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.026">
+        <source>Contact</source>
+        <target>Contacto</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.027">
+        <source>Create the API key in Notifuse under Settings → API Keys, with read and write access to contacts and lists.</source>
+        <target>Cree la clave de API en Notifuse, en Settings → API Keys, con acceso de lectura y escritura a contactos y listas.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.028">
+        <source>Details</source>
+        <target>Detalles</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.029">
+        <source>Do not sign up</source>
+        <target>No suscribir</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.030">
+        <source>Email</source>
+        <target>Correo electrónico</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.031">
+        <source>Email me</source>
+        <target>Enviarme un correo electrónico</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.032">
+        <source>Email…</source>
+        <target>Correo electrónico…</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.033">
+        <source>Event</source>
+        <target>Evento</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.034">
+        <source>Events</source>
+        <target>Eventos</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.035">
+        <source>Failed</source>
+        <target>Fallido</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.036">
+        <source>Field in Notifuse</source>
+        <target>Campo en Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.037">
+        <source>Filter</source>
+        <target>Filtrar</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.038">
+        <source>From</source>
+        <target>Desde</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.039">
+        <source>If sending stops working</source>
+        <target>Si el envío deja de funcionar</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.040">
+        <source>Information</source>
+        <target>Información</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.041">
+        <source>Invalid security token, please try again.</source>
+        <target>Token de seguridad no válido. Inténtelo de nuevo.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.042">
+        <source>Last answer from Notifuse</source>
+        <target>Última respuesta de Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.043">
+        <source>Leave it empty to keep the saved key.</source>
+        <target>Déjelo vacío para conservar la clave guardada.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.044">
+        <source>List &lt;strong&gt;%list%&lt;/strong&gt; does not ask to confirm the sign-up. In Notifuse turn on "Double opt-in" and make the list public.</source>
+        <target>La lista &lt;strong&gt;%list%&lt;/strong&gt; no pide confirmar la suscripción. En Notifuse active "Double opt-in" y haga pública la lista.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.045">
+        <source>List &lt;strong&gt;%list%&lt;/strong&gt; no longer exists in Notifuse. Choose another one.</source>
+        <target>La lista &lt;strong&gt;%list%&lt;/strong&gt; ya no existe en Notifuse. Elija otra.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.046">
+        <source>List in Notifuse</source>
+        <target>Lista en Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.047">
+        <source>List sign-up</source>
+        <target>Suscripción a la lista</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.048">
+        <source>List status</source>
+        <target>Estado en la lista</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.049">
+        <source>Log</source>
+        <target>Registro</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.050">
+        <source>Newsletter</source>
+        <target>Newsletter</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.051">
+        <source>Next attempt</source>
+        <target>Próximo intento</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.052">
+        <source>Not set</source>
+        <target>Sin configurar</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.053">
+        <source>Not set yet</source>
+        <target>Todavía no configurado</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.054">
+        <source>Nothing matches these filters.</source>
+        <target>Nada coincide con estos filtros.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.055">
+        <source>Notifuse address</source>
+        <target>Dirección de Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.056">
+        <source>Notifuse did not accept it. The reason is below.</source>
+        <target>Notifuse no lo ha aceptado. El motivo se indica abajo.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.057">
+        <source>Notifuse did not accept the connection: %error%</source>
+        <target>Notifuse no ha aceptado la conexión: %error%</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.058">
+        <source>Notifuse records where a customer came from and which pages they went through: for customers from an email link and for signed-in customers.</source>
+        <target>Notifuse registra de dónde ha llegado un cliente y por qué páginas ha pasado: para los clientes que llegan desde un enlace de un correo electrónico y para los clientes identificados.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.059">
+        <source>Number of products</source>
+        <target>Número de productos</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.060">
+        <source>On</source>
+        <target>Activado</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.061">
+        <source>One message a day at most, to the shop address.</source>
+        <target>Como máximo un mensaje al día, a la dirección de la tienda.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.062">
+        <source>Only for customers who agreed to analytics cookies.</source>
+        <target>Solo para los clientes que han aceptado las cookies analíticas.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.063">
+        <source>Only for customers who agreed to analytics cookies. In Notifuse turn on Web Analytics, add the shop domain to the allowed ones and turn on identifying customers from email links.</source>
+        <target>Solo para los clientes que han aceptado las cookies analíticas. En Notifuse active Web Analytics, añada el dominio de la tienda a los permitidos y active la identificación de clientes desde enlaces de correo electrónico.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.064">
+        <source>Order</source>
+        <target>Pedido</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.065">
+        <source>Order shipped</source>
+        <target>Pedido enviado</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.066">
+        <source>Page %page% of %pages%, %total% entries</source>
+        <target>Página %page% de %pages%, registros: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.067">
+        <source>Passes contacts, newsletter sign-ups and shop events to Notifuse.</source>
+        <target>Transmite a Notifuse los contactos, las suscripciones al boletín y los eventos de la tienda.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.068">
+        <source>PrestaShop has no clock of its own. Call this address from the server cron every 5 minutes:</source>
+        <target>PrestaShop no tiene reloj propio. Llame a esta dirección desde el cron del servidor cada 5 minutos:</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.069">
+        <source>Price drop</source>
+        <target>Bajada de precio</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.070">
+        <source>Product picture in the event</source>
+        <target>Imagen del producto en el evento</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.071">
+        <source>Product viewed</source>
+        <target>Producto visto</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.072">
+        <source>Quince Notifuse</source>
+        <target>Quince Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.073">
+        <source>Recently viewed on the contact</source>
+        <target>Vistos recientemente en el contacto</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.074">
+        <source>Registration</source>
+        <target>Registro de cuenta</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.075">
+        <source>Remove the saved secret</source>
+        <target>Eliminar el secreto guardado</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.076">
+        <source>Retry</source>
+        <target>Reintentar</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.077">
+        <source>Save</source>
+        <target>Guardar</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.078">
+        <source>Save the list</source>
+        <target>Guardar la lista</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.079">
+        <source>Saves the settings of this shop.</source>
+        <target>Guarda los ajustes de esta tienda.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.080">
+        <source>Send</source>
+        <target>Enviar</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.081">
+        <source>Send a test event</source>
+        <target>Enviar un evento de prueba</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.082">
+        <source>Send now</source>
+        <target>Enviar ahora</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.083">
+        <source>Sending from the cron</source>
+        <target>Envío desde el cron</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.084">
+        <source>Sending to Notifuse is failing on %shop%</source>
+        <target>El envío a Notifuse está fallando en %shop%</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.085">
+        <source>Sent</source>
+        <target>Enviado</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.086">
+        <source>Sent.</source>
+        <target>Enviado.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.087">
+        <source>Settings</source>
+        <target>Ajustes</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.088">
+        <source>Settings saved.</source>
+        <target>Ajustes guardados.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.089">
+        <source>Shop language</source>
+        <target>Idioma de la tienda</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.090">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.091">
+        <source>Submitted</source>
+        <target>Enviado</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.092">
+        <source>The address you sign in to Notifuse at.</source>
+        <target>La dirección en la que inicia sesión en Notifuse.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.093">
+        <source>The identifier from the Notifuse panel address, after /workspace/.</source>
+        <target>El identificador de la dirección del panel de Notifuse, después de /workspace/.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.094">
+        <source>The lists appear here once the shop connects to Notifuse.</source>
+        <target>Las listas aparecerán aquí cuando la tienda se conecte a Notifuse.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.095">
+        <source>The shop also asks to confirm the sign-up (Newsletter subscription module, verification email). Turn it off there, or the customer gets two emails.</source>
+        <target>La tienda también pide confirmar la suscripción (módulo Suscripción al boletín de noticias, correo de verificación). Desactívelo allí o el cliente recibirá dos correos electrónicos.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.096">
+        <source>The shop passes contacts, newsletter sign-ups and events to Notifuse. Automations in Notifuse decide whether a customer gets an email.</source>
+        <target>La tienda transmite a Notifuse los contactos, las suscripciones al boletín y los eventos. Las automatizaciones de Notifuse deciden si un cliente recibe un correo electrónico.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.097">
+        <source>The size an email with the cart or with a viewed product shows.</source>
+        <target>El tamaño de la imagen en un correo electrónico con el carrito o con un producto visto.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.098">
+        <source>They go to the contact timeline in Notifuse and can start automations. Events about customer behaviour only with their consent to analytics cookies.</source>
+        <target>Van a la cronología del contacto en Notifuse y pueden iniciar automatizaciones. Los eventos sobre el comportamiento del cliente, solo con su consentimiento para las cookies analíticas.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.099">
+        <source>This entry is no longer in the log.</source>
+        <target>Este registro ya no está en el historial.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.100">
+        <source>To</source>
+        <target>Hasta</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.101">
+        <source>Uninstalling removes the settings and the log. Contacts already in Notifuse stay there.</source>
+        <target>Al desinstalar se eliminan los ajustes y el registro. Los contactos que ya están en Notifuse se quedan allí.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.102">
+        <source>Visit tracking</source>
+        <target>Seguimiento de visitas</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.103">
+        <source>Visits to the shop</source>
+        <target>Visitas a la tienda</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.104">
+        <source>Waiting</source>
+        <target>En espera</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.105">
+        <source>Waiting to send</source>
+        <target>En espera de envío</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.106">
+        <source>What</source>
+        <target>Qué</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.107">
+        <source>What the shop sends</source>
+        <target>Qué envía la tienda</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.108">
+        <source>When</source>
+        <target>Cuándo</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.109">
+        <source>When Notifuse does not respond</source>
+        <target>Cuando Notifuse no responde</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.110">
+        <source>Without the secret, visits of signed-in customers are recorded without a name. What the customer did in the shop reaches Notifuse anyway.</source>
+        <target>Sin el secreto, las visitas de los clientes identificados se registran sin nombre. Lo que el cliente ha hecho en la tienda llega a Notifuse de todos modos.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.111">
+        <source>Workspace</source>
+        <target>Espacio de trabajo</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.112">
+        <source>Workspace secret</source>
+        <target>Secreto del espacio de trabajo</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.113">
+        <source>Days to wait for the confirmation</source>
+        <target>Días de espera para la confirmación</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.115">
+        <source>List sign-up without confirmation</source>
+        <target>Suscripción a la lista sin confirmación</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.114">
+        <source>Until the customer clicks the link in the email, the shop does not count them as signed up. After this many days without a click the sign-up lapses. A later click still signs them up: the shop checks the list once a day.</source>
+        <target>Mientras el cliente no haga clic en el enlace del correo electrónico, la tienda no lo considera suscrito. Tras este número de días sin clic, la suscripción caduca. Un clic posterior lo suscribe igualmente: la tienda revisa la lista una vez al día.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.116">
+        <source>The Notifuse address was not saved: %reason%</source>
+        <target>No se ha guardado la dirección de Notifuse: %reason%</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.117">
+        <source>The Notifuse address must be an absolute https:// address.</source>
+        <target>La dirección de Notifuse debe ser una dirección https:// absoluta.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.118">
+        <source>The Notifuse address has no host name.</source>
+        <target>La dirección de Notifuse no tiene nombre de host.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.119">
+        <source>The Notifuse host name does not resolve to any address.</source>
+        <target>El nombre de host de Notifuse no se resuelve en ninguna dirección.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.120">
+        <source>The Notifuse address points inside this server's own network.</source>
+        <target>La dirección de Notifuse apunta dentro de la red propia de este servidor.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

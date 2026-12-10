@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="cs-CZ" datatype="plaintext" original="ModulesQuincenotifuseAdmin">
+    <body>
+      <trans-unit id="quince.notifuse.001">
+        <source>A cart with an email address stays without an order longer than the time below.</source>
+        <target>Košík s e-mailovou adresou zůstane bez objednávky déle než doba níže.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.002">
+        <source>A customer creates an account in the shop.</source>
+        <target>Zákazník si v obchodě vytvoří účet.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.003">
+        <source>A customer places an order in the shop. Stops the cart reminders.</source>
+        <target>Zákazník v obchodě odešle objednávku. Zastaví připomínky košíku.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.004">
+        <source>A customer who signs up in the shop goes to the list in their language. Notifuse sends them an email asking to confirm the sign-up.</source>
+        <target>Zákazník, který se v obchodě přihlásí k odběru, se dostane do seznamu ve svém jazyce. Notifuse mu pošle e-mail s žádostí o potvrzení přihlášení.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.005">
+        <source>A field nothing else uses. Saving overwrites what is in it.</source>
+        <target>Pole, které nic jiného nepoužívá. Uložení přepíše jeho obsah.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.006">
+        <source>A list of recently viewed products saved on the contact card in Notifuse. A newsletter template can show it to each recipient.</source>
+        <target>Seznam nedávno zobrazených produktů uložený na kartě kontaktu v Notifuse. Šablona newsletteru ho může zobrazit každému příjemci.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.007">
+        <source>A product the customer has in favourites or in an open cart gets cheaper. Works with Quince Omnibus.</source>
+        <target>Produkt, který má zákazník v oblíbených nebo v otevřeném košíku, zlevní. Funguje s Quince Omnibus.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.008">
+        <source>A product the customer has in favourites or in an open cart is back in stock. Not sent to customers who signed up for the shop's own stock alert.</source>
+        <target>Produkt, který má zákazník v oblíbených nebo v otevřeném košíku, je opět skladem. Neposílá se zákazníkům, kteří se přihlásili k vlastnímu upozornění obchodu na naskladnění.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.009">
+        <source>A signed-in customer adds a product to the favourites list.</source>
+        <target>Přihlášený zákazník přidá produkt do seznamu oblíbených.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.010">
+        <source>A signed-in customer, or one who came from an email link, adds a product to the cart.</source>
+        <target>Přihlášený zákazník nebo zákazník, který přišel z odkazu v e-mailu, přidá produkt do košíku.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.011">
+        <source>A signed-in customer, or one who came from an email link, opens a product page. After signing in, the shop also sends the products viewed earlier in this browser.</source>
+        <target>Přihlášený zákazník nebo zákazník, který přišel z odkazu v e-mailu, otevře stránku produktu. Po přihlášení obchod pošle i produkty zobrazené dříve v tomto prohlížeči.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.012">
+        <source>API key</source>
+        <target>Klíč API</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.013">
+        <source>Abandoned cart</source>
+        <target>Opuštěný košík</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.014">
+        <source>Added to cart</source>
+        <target>Přidání do košíku</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.015">
+        <source>Added to favourites</source>
+        <target>Přidání do oblíbených</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.016">
+        <source>All</source>
+        <target>Vše</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.017">
+        <source>An order gets a status marked as shipped in the shop. With the tracking number.</source>
+        <target>Objednávka dostane stav označený v obchodě jako odeslaná. S číslem zásilky.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.018">
+        <source>Attempts</source>
+        <target>Pokusy</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.019">
+        <source>Back in stock</source>
+        <target>Opět skladem</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.020">
+        <source>Cart abandoned after (minutes)</source>
+        <target>Košík opuštěn po (minuty)</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.021">
+        <source>Check the connection</source>
+        <target>Zkontrolovat připojení</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.022">
+        <source>Checkout and registration keep working. The shop remembers what it did not send and tries again later.</source>
+        <target>Objednávky a registrace fungují dál. Obchod si pamatuje, co neodeslal, a zkusí to později znovu.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.023">
+        <source>Clear</source>
+        <target>Vymazat</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.024">
+        <source>Connected to workspace &lt;strong&gt;%workspace%&lt;/strong&gt;.</source>
+        <target>Připojeno k pracovnímu prostoru &lt;strong&gt;%workspace%&lt;/strong&gt;.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.025">
+        <source>Connection to Notifuse</source>
+        <target>Připojení k Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.026">
+        <source>Contact</source>
+        <target>Kontakt</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.027">
+        <source>Create the API key in Notifuse under Settings → API Keys, with read and write access to contacts and lists.</source>
+        <target>Klíč API vytvořte v Notifuse v Settings → API Keys s přístupem pro čtení a zápis ke kontaktům a seznamům.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.028">
+        <source>Details</source>
+        <target>Podrobnosti</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.029">
+        <source>Do not sign up</source>
+        <target>Nepřihlašovat</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.030">
+        <source>Email</source>
+        <target>E-mail</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.031">
+        <source>Email me</source>
+        <target>Pošlete mi e-mail</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.032">
+        <source>Email…</source>
+        <target>E-mail…</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.033">
+        <source>Event</source>
+        <target>Událost</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.034">
+        <source>Events</source>
+        <target>Události</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.035">
+        <source>Failed</source>
+        <target>Neúspěšné</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.036">
+        <source>Field in Notifuse</source>
+        <target>Pole v Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.037">
+        <source>Filter</source>
+        <target>Filtrovat</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.038">
+        <source>From</source>
+        <target>Od</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.039">
+        <source>If sending stops working</source>
+        <target>Když odesílání přestane fungovat</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.040">
+        <source>Information</source>
+        <target>Informace</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.041">
+        <source>Invalid security token, please try again.</source>
+        <target>Neplatný bezpečnostní token, zkuste to prosím znovu.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.042">
+        <source>Last answer from Notifuse</source>
+        <target>Poslední odpověď Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.043">
+        <source>Leave it empty to keep the saved key.</source>
+        <target>Nechte prázdné, chcete-li ponechat uložený klíč.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.044">
+        <source>List &lt;strong&gt;%list%&lt;/strong&gt; does not ask to confirm the sign-up. In Notifuse turn on "Double opt-in" and make the list public.</source>
+        <target>Seznam &lt;strong&gt;%list%&lt;/strong&gt; nežádá o potvrzení přihlášení. V Notifuse zapněte „Double opt-in“ a nastavte seznam jako veřejný.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.045">
+        <source>List &lt;strong&gt;%list%&lt;/strong&gt; no longer exists in Notifuse. Choose another one.</source>
+        <target>Seznam &lt;strong&gt;%list%&lt;/strong&gt; v Notifuse už neexistuje. Vyberte jiný.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.046">
+        <source>List in Notifuse</source>
+        <target>Seznam v Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.047">
+        <source>List sign-up</source>
+        <target>Přihlášení do seznamu</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.048">
+        <source>List status</source>
+        <target>Stav v seznamu</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.049">
+        <source>Log</source>
+        <target>Protokol</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.050">
+        <source>Newsletter</source>
+        <target>Newsletter</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.051">
+        <source>Next attempt</source>
+        <target>Další pokus</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.052">
+        <source>Not set</source>
+        <target>Nenastaveno</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.053">
+        <source>Not set yet</source>
+        <target>Zatím nenastaveno</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.054">
+        <source>Nothing matches these filters.</source>
+        <target>Těmto filtrům nic neodpovídá.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.055">
+        <source>Notifuse address</source>
+        <target>Adresa Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.056">
+        <source>Notifuse did not accept it. The reason is below.</source>
+        <target>Notifuse to nepřijal. Důvod je uveden níže.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.057">
+        <source>Notifuse did not accept the connection: %error%</source>
+        <target>Notifuse nepřijal připojení: %error%</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.058">
+        <source>Notifuse records where a customer came from and which pages they went through: for customers from an email link and for signed-in customers.</source>
+        <target>Notifuse zaznamenává, odkud zákazník přišel a kterými stránkami prošel: u zákazníků z odkazu v e-mailu a u přihlášených zákazníků.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.059">
+        <source>Number of products</source>
+        <target>Počet produktů</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.060">
+        <source>On</source>
+        <target>Zapnuto</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.061">
+        <source>One message a day at most, to the shop address.</source>
+        <target>Nejvýše jedna zpráva denně, na adresu obchodu.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.062">
+        <source>Only for customers who agreed to analytics cookies.</source>
+        <target>Jen u zákazníků, kteří souhlasili s analytickými cookies.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.063">
+        <source>Only for customers who agreed to analytics cookies. In Notifuse turn on Web Analytics, add the shop domain to the allowed ones and turn on identifying customers from email links.</source>
+        <target>Jen u zákazníků, kteří souhlasili s analytickými cookies. V Notifuse zapněte Web Analytics, přidejte doménu obchodu mezi povolené a zapněte identifikaci zákazníků z odkazů v e-mailech.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.064">
+        <source>Order</source>
+        <target>Objednávka</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.065">
+        <source>Order shipped</source>
+        <target>Objednávka odeslána</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.066">
+        <source>Page %page% of %pages%, %total% entries</source>
+        <target>Stránka %page% z %pages%, počet záznamů: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.067">
+        <source>Passes contacts, newsletter sign-ups and shop events to Notifuse.</source>
+        <target>Předává do Notifuse kontakty, přihlášky k newsletteru a události obchodu.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.068">
+        <source>PrestaShop has no clock of its own. Call this address from the server cron every 5 minutes:</source>
+        <target>PrestaShop nemá vlastní hodiny. Volejte tuto adresu ze serverového cronu každých 5 minut:</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.069">
+        <source>Price drop</source>
+        <target>Pokles ceny</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.070">
+        <source>Product picture in the event</source>
+        <target>Obrázek produktu v události</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.071">
+        <source>Product viewed</source>
+        <target>Zobrazený produkt</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.072">
+        <source>Quince Notifuse</source>
+        <target>Quince Notifuse</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.073">
+        <source>Recently viewed on the contact</source>
+        <target>Nedávno zobrazené na kontaktu</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.074">
+        <source>Registration</source>
+        <target>Registrace</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.075">
+        <source>Remove the saved secret</source>
+        <target>Odstranit uložený tajný klíč</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.076">
+        <source>Retry</source>
+        <target>Zkusit znovu</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.077">
+        <source>Save</source>
+        <target>Uložit</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.078">
+        <source>Save the list</source>
+        <target>Uložit seznam</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.079">
+        <source>Saves the settings of this shop.</source>
+        <target>Uloží nastavení tohoto obchodu.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.080">
+        <source>Send</source>
+        <target>Odeslat</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.081">
+        <source>Send a test event</source>
+        <target>Odeslat testovací událost</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.082">
+        <source>Send now</source>
+        <target>Odeslat nyní</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.083">
+        <source>Sending from the cron</source>
+        <target>Odesílání z cronu</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.084">
+        <source>Sending to Notifuse is failing on %shop%</source>
+        <target>Odesílání do Notifuse selhává v obchodě %shop%</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.085">
+        <source>Sent</source>
+        <target>Odesláno</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.086">
+        <source>Sent.</source>
+        <target>Odesláno.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.087">
+        <source>Settings</source>
+        <target>Nastavení</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.088">
+        <source>Settings saved.</source>
+        <target>Nastavení uloženo.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.089">
+        <source>Shop language</source>
+        <target>Jazyk obchodu</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.090">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.091">
+        <source>Submitted</source>
+        <target>Vytvořeno</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.092">
+        <source>The address you sign in to Notifuse at.</source>
+        <target>Adresa, na které se přihlašujete do Notifuse.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.093">
+        <source>The identifier from the Notifuse panel address, after /workspace/.</source>
+        <target>Identifikátor z adresy panelu Notifuse, za /workspace/.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.094">
+        <source>The lists appear here once the shop connects to Notifuse.</source>
+        <target>Seznamy se zde objeví, jakmile se obchod připojí k Notifuse.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.095">
+        <source>The shop also asks to confirm the sign-up (Newsletter subscription module, verification email). Turn it off there, or the customer gets two emails.</source>
+        <target>Obchod také žádá o potvrzení přihlášení (modul Odběr newsletteru, ověřovací e-mail). Tam ho vypněte, jinak zákazník dostane dva e-maily.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.096">
+        <source>The shop passes contacts, newsletter sign-ups and events to Notifuse. Automations in Notifuse decide whether a customer gets an email.</source>
+        <target>Obchod předává do Notifuse kontakty, přihlášky k newsletteru a události. O tom, zda zákazník dostane e-mail, rozhodují automatizace v Notifuse.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.097">
+        <source>The size an email with the cart or with a viewed product shows.</source>
+        <target>Velikost obrázku v e-mailu s košíkem nebo se zobrazeným produktem.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.098">
+        <source>They go to the contact timeline in Notifuse and can start automations. Events about customer behaviour only with their consent to analytics cookies.</source>
+        <target>Ukládají se na časovou osu kontaktu v Notifuse a mohou spouštět automatizace. Události o chování zákazníka jen s jeho souhlasem s analytickými cookies.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.099">
+        <source>This entry is no longer in the log.</source>
+        <target>Tento záznam už v protokolu není.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.100">
+        <source>To</source>
+        <target>Do</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.101">
+        <source>Uninstalling removes the settings and the log. Contacts already in Notifuse stay there.</source>
+        <target>Odinstalace odstraní nastavení a protokol. Kontakty, které už jsou v Notifuse, tam zůstanou.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.102">
+        <source>Visit tracking</source>
+        <target>Sledování návštěv</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.103">
+        <source>Visits to the shop</source>
+        <target>Návštěvy obchodu</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.104">
+        <source>Waiting</source>
+        <target>Čekající</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.105">
+        <source>Waiting to send</source>
+        <target>Čeká na odeslání</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.106">
+        <source>What</source>
+        <target>Co</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.107">
+        <source>What the shop sends</source>
+        <target>Co obchod odesílá</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.108">
+        <source>When</source>
+        <target>Kdy</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.109">
+        <source>When Notifuse does not respond</source>
+        <target>Když Notifuse neodpovídá</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.110">
+        <source>Without the secret, visits of signed-in customers are recorded without a name. What the customer did in the shop reaches Notifuse anyway.</source>
+        <target>Bez tajného klíče se návštěvy přihlášených zákazníků zaznamenávají bez jména. Co zákazník v obchodě udělal, se do Notifuse dostane i tak.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.111">
+        <source>Workspace</source>
+        <target>Pracovní prostor</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.112">
+        <source>Workspace secret</source>
+        <target>Tajný klíč pracovního prostoru</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.113">
+        <source>Days to wait for the confirmation</source>
+        <target>Počet dní čekání na potvrzení</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.115">
+        <source>List sign-up without confirmation</source>
+        <target>Přihlášení do seznamu bez potvrzení</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.114">
+        <source>Until the customer clicks the link in the email, the shop does not count them as signed up. After this many days without a click the sign-up lapses. A later click still signs them up: the shop checks the list once a day.</source>
+        <target>Dokud zákazník neklikne na odkaz v e-mailu, obchod ho nepočítá jako přihlášeného. Po tomto počtu dní bez kliknutí přihláška propadne. Pozdější kliknutí ho přesto přihlásí: obchod kontroluje seznam jednou denně.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.116">
+        <source>The Notifuse address was not saved: %reason%</source>
+        <target>Adresa Notifuse nebyla uložena: %reason%</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.117">
+        <source>The Notifuse address must be an absolute https:// address.</source>
+        <target>Adresa Notifuse musí být absolutní adresa https://.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.118">
+        <source>The Notifuse address has no host name.</source>
+        <target>Adresa Notifuse nemá název hostitele.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.119">
+        <source>The Notifuse host name does not resolve to any address.</source>
+        <target>Název hostitele Notifuse se nepřevádí na žádnou adresu.</target>
+      </trans-unit>
+      <trans-unit id="quince.notifuse.120">
+        <source>The Notifuse address points inside this server's own network.</source>
+        <target>Adresa Notifuse směřuje do vlastní sítě tohoto serveru.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
