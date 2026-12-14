@@ -82,7 +82,7 @@ class SettingsController extends QuinceController
                 null,
                 $idShop
             ),
-            'layoutTitle' => 'Notifuse',
+            'layoutTitle' => $this->trans('Notifuse', self::DOMENA),
             'layoutTitleDomain' => self::DOMENA,
             'quinceRoute' => 'quince_notifuse_settings',
             'quinceTabs' => self::zakladki(),

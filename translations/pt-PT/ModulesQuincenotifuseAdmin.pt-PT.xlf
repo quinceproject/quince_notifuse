@@ -482,6 +482,11 @@
         <source>The Notifuse address points inside this server's own network.</source>
         <target>O endereço do Notifuse aponta para dentro da rede do próprio servidor.</target>
       </trans-unit>
+      <!-- Tytuł strony panelu (layoutTitle) -->
+      <trans-unit id="quince.title.notifuse">
+        <source>Notifuse</source>
+        <target>Notifuse</target>
+      </trans-unit>
     </body>
   </file>
 </xliff>
